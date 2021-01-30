@@ -5,7 +5,7 @@ Welcome to the rdzwx-go wiki!
 <tr><td><img style="float: left;" src="img/screen1.png" width="320"/>
 <td>
 <p>
-  Basic usage: tap &#8982;
+  Basic usage:
   <ul> 
   <li> tap &#8982; for prediction (start: last RX) <br>
        hold &#8982; to show/hide prediction parameters
