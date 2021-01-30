@@ -13,6 +13,10 @@ Welcome to the rdzwx-go wiki!
   <li> tap &#9635; to zoom to [GPS pos + last RX + prediciton] 
   <li> hold <img src="img/ballon.png" width=20/> for context menu<br>
        prediction / zoom / external map / delete
+  <li> tap <img src="img/landing.png" width=20/> for landing point info<br>
+       hold for context menu (zoom / external map)
+  <li> hold <img src="img/marker-icon.png" width=20/> for context menu<br>
+       zoom
   </ul>
 </td></tr>
 <tr>
