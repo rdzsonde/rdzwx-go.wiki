@@ -19,11 +19,10 @@ Welcome to the rdzwx-go wiki!
        zoom
   <li> tap green &#x2714;</span> for TTGO config web site<br>
        (discovered using mDNS)
-  <li> Back button will force exit of application;<br>
-       If app is put in background while having TTGO connection:
-       will remain active (GPS, TTGO TCP connection, mDNS lookup, reconnection to TTGO) <br>
-       If app is put in background without TTGO connection:
-       stops all activities (will not try to connect to TTGO while in background)
+  <li> Back button will force exit of application;
+  <li> App put in background with TTGO connection: will remain active<br>
+       (GPS, TTGO connection)<br>
+  <li  App put in background without TTGO connection: stop all activities
   </ul>
 </td></tr>
 <tr>
