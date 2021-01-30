@@ -17,8 +17,13 @@ Welcome to the rdzwx-go wiki!
        hold for context menu (zoom / external map)
   <li> hold <img src="img/marker-icon.png" width=20/> for context menu<br>
        zoom
-  <li> tap &#x2714; for TTGO config web site<br>
+  <li> tap green &#x2714;</span> for TTGO config web site<br>
        (discovered using mDNS)
+  <li> Back button will force exit of application;<br>
+       If app is put in background while having TTGO connection:
+       will remain active (GPS, TTGO TCP connection, mDNS lookup, reconnection to TTGO) <br>
+       If app is put in background without TTGO connection:
+       stops all activities (will not try to connect to TTGO while in background)
   </ul>
 </td></tr>
 <tr>
