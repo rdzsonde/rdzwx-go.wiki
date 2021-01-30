@@ -1,9 +1,7 @@
 Welcome to the rdzwx-go wiki!
 
-<? <img src="img/screen1.png" alt="drawing" width="200"/> ?>
+<? <img src="img/screen1.png" width="400"/> ?>
 
-![test](img/screen1.png)
+<? <img src="img/screen2.png" width="400"/> ?>
 
-[[img/screen2.png]]
-
-![test](img/screen3.png =2x)
+<? <img src="img/screen3.png" width="400"/> ?>
