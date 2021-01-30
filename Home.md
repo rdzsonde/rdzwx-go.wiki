@@ -1,5 +1,7 @@
 Welcome to the rdzwx-go wiki!
 
-[[img/screen1.png]]
+![test](img/screen1.png)
 
 [[img/screen2.png]]
+
+![test](img/screen3.png =2x)
