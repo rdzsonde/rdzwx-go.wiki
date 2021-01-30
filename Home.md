@@ -1,13 +1,17 @@
 Welcome to the rdzwx-go wiki!
 
 <div>
-<img style="float: left;" src="img/screen1.png" width="320"/>
+<table>
+<tr><td><img style="float: left;" src="img/screen1.png" width="320"/>
+<td>
 <p>
-  <h2>Basic usage:</h2>
+  Basic usage:
   <ul>
   <li>
   </ul>
-<br> 
-<img src="img/screen2.png" width="320"/>
-<img src="img/screen3.png" width="320"/> 
+</td></tr>
+<tr>
+<td><img src="img/screen2.png" width="320"/></td>
+<td><img src="img/screen3.png" width="320"/></td>
+</tr></table>
 </div>
