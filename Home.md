@@ -12,11 +12,10 @@ Welcome to the rdzwx-go wiki!
   <li> tap [i] to show/hide last RX info
   <li> tap &#9635; to zoom to [GPS pos + last RX + prediction] 
   <li> hold <img src="img/ballon.png" width=20/> for context menu<br>
-       prediction / zoom / external map / delete
+       <i>(prediction / zoom / external map / delete)</i>
   <li> tap <img src="img/landing.png" width=20/> for landing point info<br>
-       hold for context menu (zoom / external map)
-  <li> hold <img src="img/marker-icon.png" width=20/> for context menu<br>
-       zoom
+       hold for context menu <i>(zoom / external map)</i>
+  <li> hold <img src="img/marker-icon.png" width=20/> for context menu <i>(zoom)</i>
   <li> tap green &#x2714;</span> for TTGO config web site<br>
        (discovered using mDNS)
   <li> Back button will force exit of application;
