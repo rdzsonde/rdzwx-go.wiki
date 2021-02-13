@@ -9,7 +9,7 @@ Welcome to the rdzwx-go wiki!
   <ul> 
   <li> tap &#8982; for prediction (start: last RX) <br>
        hold &#8982; to show/hide prediction parameters
-  <li> tap [i] to show/hide last RX info
+  <li> tap [i] to switch between show RX info / direction / hide
   <li> tap &#9635; to zoom to [GPS pos + last RX + prediction] 
   <li> hold <img src="img/ballon.png" width=20/> for context menu<br>
        <i>(prediction / zoom / external map / delete)</i>
