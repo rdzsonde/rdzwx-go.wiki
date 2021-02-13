@@ -29,7 +29,7 @@ Welcome to the rdzwx-go wiki!
 <td><img src="img/screen3.png" width="320"/></td>
 </tr>
 <tr>
-<td>
+<td><img src="img/screen4.png" width="320"/></td>
 <td>
 Direction display:
 <ul>
