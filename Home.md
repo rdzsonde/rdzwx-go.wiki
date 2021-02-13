@@ -22,6 +22,8 @@ Welcome to the rdzwx-go wiki!
   <li> App put in background with TTGO connection:<br>
        will remain active (GPS, TTGO connection)
   <li>  App put in background without TTGO connection: <br>stop all activities
+  <li> Direction display (circle): north is up, red arrow points to sonde, black is phone orientation (compass),
+       circle is walking direction from GPS (yellow if current)
   </ul>
 </td></tr>
 <tr>
