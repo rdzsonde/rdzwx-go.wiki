@@ -39,5 +39,11 @@ Direction display:
 <li> small circle is walking direction from GPS<br>
    yellow: current, gray: no direction info from GPS
 </ul>
+
+Note:
+<ul>
+<li>Height on TTGO display is raw GPS ellipsoid height<br>(as received from radiosonde). 
+<li> The app transforms this into EGM96 geoid height<br>(basically "height above mean sea level").
+</ul>
 </table>
 </div>
